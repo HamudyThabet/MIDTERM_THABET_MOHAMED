@@ -1,0 +1,264 @@
+{
+  "info": {
+    "_postman_id": "21e321e2-0238-41f0-b70e-82d7469a3ecd",
+    "name": "Webex Midterm",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "53962444",
+    "_collection_link": "https://go.postman.co/collection/53962444-21e321e2-0238-41f0-b70e-82d7469a3ecd?source=collection_link"
+  },
+  "item": [
+    {
+      "name": "Get Rooms",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{auth_secret_0rif}}",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "https://webexapis.com/v1/rooms",
+          "protocol": "https",
+          "host": [
+            "webexapis",
+            "com"
+          ],
+          "path": [
+            "v1",
+            "rooms"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Send Message",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{auth_secret_0rif}}",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"roomId\":\"Y2lzY29zcGFyazovL3VybjpURUFNOnVzLXdlc3QtMl9yL1JPT00vNTU1OGRlMjAtNmQ5OC0xMWYxLWI0ZDUtYmQ1MDVkOTEwNDRk\",\r\n    \"text\":\"Hello from Postman\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "https://webexapis.com/v1/messages",
+          "protocol": "https",
+          "host": [
+            "webexapis",
+            "com"
+          ],
+          "path": [
+            "v1",
+            "messages"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Edit Message",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{auth_secret_0rif}}",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "PUT",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"roomId\":\"Y2lzY29zcGFyazovL3VybjpURUFNOnVzLXdlc3QtMl9yL1JPT00vNTU1OGRlMjAtNmQ5OC0xMWYxLWI0ZDUtYmQ1MDVkOTEwNDRk\",\r\n    \"text\":\"Edited via Postman\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "https://webexapis.com/v1/messages/Y2lzY29zcGFyazovL3VybjpURUFNOnVzLXdlc3QtMl9yL01FU1NBR0UvMTcyMDFkNzAtNmRhOC0xMWYxLTlkNWUtZWRiMzEzNWExNDhm",
+          "protocol": "https",
+          "host": [
+            "webexapis",
+            "com"
+          ],
+          "path": [
+            "v1",
+            "messages",
+            "Y2lzY29zcGFyazovL3VybjpURUFNOnVzLXdlc3QtMl9yL01FU1NBR0UvMTcyMDFkNzAtNmRhOC0xMWYxLTlkNWUtZWRiMzEzNWExNDhm"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Add Member",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{auth_secret_0rif}}",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"roomId\":\"Y2lzY29zcGFyazovL3VybjpURUFNOnVzLXdlc3QtMl9yL1JPT00vNTU1OGRlMjAtNmQ5OC0xMWYxLWI0ZDUtYmQ1MDVkOTEwNDRk\",\r\n    \"personEmail\":\"hamudybluesky@gmail.com\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "https://webexapis.com/v1/memberships",
+          "protocol": "https",
+          "host": [
+            "webexapis",
+            "com"
+          ],
+          "path": [
+            "v1",
+            "memberships"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Retrieve Room Information",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{auth_secret_0rif}}",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "https://webexapis.com/v1/rooms",
+          "protocol": "https",
+          "host": [
+            "webexapis",
+            "com"
+          ],
+          "path": [
+            "v1",
+            "rooms"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Schedule Meeting",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{auth_secret_0rif}}",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"title\": \"DevOps Midterm Meeting\",\r\n  \"start\": \"2026-06-25T09:00:00Z\",\r\n  \"end\": \"2026-06-25T10:00:00Z\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "https://webexapis.com/v1/meetings",
+          "protocol": "https",
+          "host": [
+            "webexapis",
+            "com"
+          ],
+          "path": [
+            "v1",
+            "meetings"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "List Meetings or Recordings",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{auth_secret_0rif}}",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "https://webexapis.com/v1/meetings",
+          "protocol": "https",
+          "host": [
+            "webexapis",
+            "com"
+          ],
+          "path": [
+            "v1",
+            "meetings"
+          ]
+        }
+      },
+      "response": []
+    }
+  ],
+  "variable": [
+    {
+      "key": "auth_secret_0rif",
+      "secret": true
+    }
+  ]
+}
